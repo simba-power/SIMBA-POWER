@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SIMBA POWER - Masuk</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="login-layout">
+    <section class="hero">
+      <h1>Pantau stok bahan bakar,<br>hindari krisis pasokan.</h1>
+      <p>Sistem monitoring stok batu bara PLTU dengan perhitungan HOP dan simulasi ketahanan stok.</p>
+    </section>
+
+    <section class="kartu kartu-login">
+      <img src="img/logo.png" alt="Logo SIMBA POWER" class="logo-login">
+      <h2>Masuk</h2>
+      <p class="sub">Gunakan akun operator PLTU Anda</p>
+
+      <form id="form-login">
+        <label for="username">Username</label>
+        <input type="text" id="username" placeholder="operator.pltu1">
+
+        <label for="password">Password</label>
+        <input type="password" id="password" placeholder="••••••••">
+
+        <p id="pesan-error" class="pesan-error"></p>
+        <button type="submit" class="tombol tombol-gelap">Masuk</button>
+      </form>
+    </section>
+
+  </main>
+
+  <script src="js/akun.js"></script>
+  <script src="js/login.js"></script>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SIMBA POWER - Laporan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+
+  <header id="topbar" class="topbar"></header>
+
+  <main class="konten">
+    <h1 class="judul">Laporan &amp; Ekspor</h1>
+    <p class="subjudul" id="sub"></p>
+
+    <section class="kartu kartu-lebar">
+      <div class="kartu-judul">
+        <h3>Proyeksi stok 60 hari (tiap 5 hari)</h3>
+        <div class="baris-tombol sembunyi-cetak">
+          <button class="tombol-pil" id="tombol-csv">Unduh CSV proyeksi</button>
+          <button class="tombol-utama" id="tombol-cetak">Cetak / simpan PDF</button>
+        </div>
+      </div>
+      <table class="tabel">
+        <thead><tr><th>Hari</th><th>Tanggal</th><th>Stok</th><th>HOP</th><th>Status</th></tr></thead>
+        <tbody id="isi-tabel"></tbody>
+      </table>
+    </section>
+
+    <section class="kartu kartu-lebar">
+      <div class="kartu-judul">
+        <h3>Histori pencatatan</h3>
+        <div class="baris-tombol sembunyi-cetak">
+          <button class="tombol-pil" id="tombol-catat">Catat sekarang</button>
+          <button class="tombol-pil" id="tombol-csv-histori">Unduh CSV histori</button>
+          <button class="tombol-kecil" id="tombol-hapus">Hapus histori</button>
+        </div>
+      </div>
+      <table class="tabel">
+        <thead><tr><th>Waktu</th><th>Stok</th><th>HOP</th><th>Status stok</th><th>Status emisi</th><th>Keterangan</th></tr></thead>
+        <tbody id="isi-histori"></tbody>
+      </table>
+    </section>
+  </main>
+
+  <script src="js/auth.js"></script>
+  <script src="js/penyimpanan.js"></script>
+  <script src="js/perhitungan.js"></script>
+  <script src="js/grafik.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/mesin.js"></script>
+  <script src="js/laporan.js"></script>
+</body>
+</html>

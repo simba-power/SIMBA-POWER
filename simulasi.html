@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SIMBA POWER - Simulasi Ketahanan Stok</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+
+  <header id="topbar" class="topbar"></header>
+
+  <main class="konten">
+    <h1 class="judul">Simulasi Ketahanan Stok</h1>
+    <p class="subjudul">Geser nilainya untuk melihat berapa lama stok bertahan. Data asli tidak berubah.</p>
+
+    <section class="grid">
+      <article class="kartu">
+        <h3>Skenario</h3>
+        <label class="geser"><span>Stok awal <b><span id="v-stokAwal"></span> ton</b></span>
+          <input type="range" id="stokAwal" min="0" step="500"></label>
+        <label class="geser"><span>Konsumsi harian <b><span id="v-konsumsiHarian"></span> ton/hari</b></span>
+          <input type="range" id="konsumsiHarian" min="500" step="100"></label>
+        <label class="geser"><span>Lead time pasokan <b><span id="v-leadTime"></span> hari</b></span>
+          <input type="range" id="leadTime" min="1" step="1"></label>
+        <button class="tombol-pil tombol-gelap" id="tombol-reset">Kembalikan ke data asli</button>
+      </article>
+
+      <article class="kartu kartu-gelap">
+        <div class="kartu-judul"><h3>Hasil simulasi</h3><span class="badge" id="badge-status">-</span></div>
+        <p class="hop-besar" id="hop">-</p>
+        <p class="redup">hari HOP</p>
+        <p class="saran" id="kesimpulan"></p>
+        <div class="pasokan"><div><span class="redup">Emisi pada skenario ini</span><span class="badge" id="badge-emisi">-</span></div></div>
+      </article>
+    </section>
+
+    <section class="kartu kartu-lebar">
+      <h3>Proyeksi stok</h3>
+      <div id="grafik"></div>
+    </section>
+  </main>
+
+  <script src="js/auth.js"></script>
+  <script src="js/penyimpanan.js"></script>
+  <script src="js/perhitungan.js"></script>
+  <script src="js/grafik.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/mesin.js"></script>
+  <script src="js/simulasi.js"></script>
+</body>
+</html>

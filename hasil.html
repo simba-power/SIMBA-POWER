@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SIMBA POWER - Hasil Monitoring</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+
+  <header id="topbar" class="topbar"></header>
+
+  <main class="konten">
+    <h1 class="judul">Hasil Monitoring</h1>
+    <p class="subjudul">Hasil perhitungan dari data yang kamu isi di Input Data.</p>
+    <div id="banner" class="banner tersembunyi"></div>
+    <div id="banner-emisi" class="banner tersembunyi"></div>
+
+    <section class="grid">
+      <article class="kartu kartu-gelap">
+        <div class="kartu-judul"><h3>Hari Operasi Pembangkit (HOP)</h3><span class="badge" id="badge-status">-</span></div>
+        <p class="hop-besar" id="hop">-</p>
+        <p class="redup">hari</p>
+        <p class="saran" id="saran"></p>
+        <div class="pasokan"><div><span class="redup">Emisi CO₂ harian</span><strong id="h-emisi">-</strong></div><div><span class="redup">Status emisi</span><span class="badge" id="badge-emisi">-</span></div></div>
+      </article>
+
+      <article class="kartu">
+        <h3>Rincian perhitungan</h3>
+        <table class="tabel tabel-rinci"><tbody id="isi-tabel"></tbody></table>
+      </article>
+    </section>
+
+    <section class="kartu kartu-lebar">
+      <h3>Proyeksi stok 30 hari</h3>
+      <div id="grafik"></div>
+    </section>
+  </main>
+
+  <script src="js/auth.js"></script>
+  <script src="js/penyimpanan.js"></script>
+  <script src="js/perhitungan.js"></script>
+  <script src="js/grafik.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/mesin.js"></script>
+  <script src="js/hasil.js"></script>
+</body>
+</html>

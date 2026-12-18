@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SIMBA POWER - Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+
+  <header id="topbar" class="topbar"></header>
+
+  <main class="konten">
+    <h1 class="judul" id="judul">Selamat datang</h1>
+    <p class="subjudul" id="subjudul"></p>
+
+    <div id="banner" class="banner tersembunyi"></div>
+    <div id="banner-emisi" class="banner tersembunyi"></div>
+
+    <section class="angka-besar">
+      <div><span>Stok (ton)</span><strong id="angka-stok">-</strong></div>
+      <div><span>HOP (hari)</span><strong id="angka-hop">-</strong></div>
+      <div><span>Lead time (hari)</span><strong id="angka-lead">-</strong></div>
+      <div><span>Emisi CO₂ (ton/hari)</span><strong id="angka-emisi">-</strong><span class="badge" id="badge-emisi">-</span></div>
+    </section>
+
+    <section class="grid">
+      <article class="kartu kartu-gelap">
+        <div class="kartu-judul">
+          <h3>Status Stok</h3>
+          <span class="badge" id="badge-status">-</span>
+        </div>
+        <p class="hop-besar" id="hop-besar">-</p>
+        <p class="redup">hari HOP</p>
+        <div class="pasokan">
+          <div><span class="redup">Dalam perjalanan</span><strong id="pasokan-ton">-</strong></div>
+          <div><span class="redup">HOP bila semua tiba</span><strong id="pasokan-hop">-</strong></div>
+        </div>
+      </article>
+
+      <article class="kartu">
+        <h3>Pengiriman Batu Bara</h3>
+        <table class="tabel">
+          <thead><tr><th>Tongkang</th><th>Tonase</th><th>Tiba</th><th>Status</th></tr></thead>
+          <tbody id="isi-tabel"></tbody>
+        </table>
+      </article>
+    </section>
+
+    <section class="grid grid-bawah">
+      <article class="kartu">
+        <h3>Proyeksi stok 30 hari</h3>
+        <p class="redup">Dengan konsumsi tetap dan tanpa pengiriman baru.</p>
+        <div id="grafik"></div>
+      </article>
+
+      <article class="kartu kartu-donut">
+        <h3>Isi stockpile</h3>
+        <div id="donut"></div>
+        <p class="redup" id="donut-ket"></p>
+      </article>
+    </section>
+  </main>
+
+  <script src="js/auth.js"></script>
+  <script src="js/penyimpanan.js"></script>
+  <script src="js/perhitungan.js"></script>
+  <script src="js/grafik.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/mesin.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

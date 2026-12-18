@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SIMBA POWER - Input Data</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+
+  <header id="topbar" class="topbar"></header>
+
+  <main class="konten">
+    <h1 class="judul">Input Data</h1>
+    <p class="subjudul">Isi data stockpile dan pasokan. Dashboard, Hasil Monitoring, dan Simulasi ikut berubah otomatis.</p>
+
+    <section class="grid grid-input">
+      <form class="kartu" id="form-parameter" novalidate>
+        <h3>Parameter stockpile</h3>
+        <div class="form-grid">
+          <label class="isian"><span>Nama PLTU</span><input type="text" id="namaPltu"  required></label>
+          <label class="isian"><span>Stok saat ini <em>(ton)</em></span><input type="number" id="stokAwal"  required></label>
+          <label class="isian"><span>Kapasitas stockpile <em>(ton)</em></span><input type="number" id="kapasitas"  required></label>
+          <label class="isian"><span>Konsumsi harian <em>(ton/hari)</em></span><input type="number" id="konsumsiHarian"  required></label>
+          <label class="isian"><span>Nilai kalor <em>(kcal/kg)</em></span><input type="number" id="nilaiKalor"  required></label>
+          <label class="isian"><span>Harga batu bara <em>(Rp/ton)</em></span><input type="number" id="harga"  required></label>
+          <label class="isian"><span>Lead time pasokan <em>(hari)</em></span><input type="number" id="leadTime"  required></label>
+          <label class="isian"><span>Safety stock <em>(hari)</em></span><input type="number" id="safetyStock"  required></label>
+          <label class="isian"><span>Batas peringatan H- <em>(hari)</em></span><input type="number" id="batasPeringatan"  required></label>
+          <label class="isian"><span>Batas pesan H- <em>(hari)</em></span><input type="number" id="batasPesan"  required></label>
+          <label class="isian"><span>Faktor emisi <em>(ton CO₂/ton batu bara)</em></span><input type="number" id="faktorEmisi" step="any" required></label>
+          <label class="isian"><span>Batas emisi harian <em>(ton CO₂/hari)</em></span><input type="number" id="batasEmisi" step="any" required></label>
+        </div>
+        <p class="galat" id="galat" role="alert"></p>
+        <div class="baris-tombol">
+          <button type="submit" class="tombol-utama">Simpan data</button>
+          <button type="button" class="tombol-pil" id="tombol-reset">Kembalikan ke awal</button>
+        </div>
+      </form>
+
+      <article class="kartu">
+        <h3>Jadwal tongkang</h3>
+        <table class="tabel">
+          <thead><tr><th>Tongkang</th><th>Tonase</th><th>Tiba</th><th>Status</th><th></th></tr></thead>
+          <tbody id="isi-tabel"></tbody>
+        </table>
+        <form id="form-tongkang" class="form-tongkang">
+          <input id="t-nama" placeholder="Nama tongkang">
+          <input id="t-tonase" type="number" min="1" placeholder="Tonase (ton)">
+          <input id="t-tiba" placeholder="Tiba, mis. 24 Des">
+          <select id="t-status"><option>Dikirim</option><option>Tiba</option><option>Tertunda</option></select>
+          <button type="submit" class="tombol-utama">Tambah tongkang</button>
+        </form>
+      </article>
+    </section>
+
+    <section class="kartu kartu-lebar">
+      <h3>Kecepatan waktu (untuk demo)</h3>
+      <p class="redup">Stok berkurang mengikuti waktu. Percepat waktu supaya perubahan status terlihat tanpa menunggu berhari-hari.</p>
+      <select id="kecepatan" class="pilih">
+        <option value="1">Waktu nyata (×1)</option>
+        <option value="60">1 detik = 1 menit (×60)</option>
+        <option value="3600">1 detik = 1 jam (×3.600)</option>
+        <option value="86400">1 detik = 1 hari (×86.400)</option>
+      </select>
+    </section>
+  </main>
+
+  <script src="js/auth.js"></script>
+  <script src="js/penyimpanan.js"></script>
+  <script src="js/perhitungan.js"></script>
+  <script src="js/grafik.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/mesin.js"></script>
+  <script src="js/input-data.js"></script>
+</body>
+</html>
